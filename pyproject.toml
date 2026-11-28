@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "py-devtools-cli"
+version = "0.1.0"
+description = "A lightweight, zero-dependency Python CLI toolkit for developers."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  { name = "memomml", email = "6710301010@cdti.ac.th" }
+]
+
+[project.scripts]
+devtools = "py_devtools.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
